@@ -1,0 +1,116 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.todo-app{
+    width:100%;
+    max-width:450px;
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.todo-app h2{
+    text-align:center;
+    color:#2575fc;
+    margin-bottom:25px;
+}
+
+.todo-app h2 i{
+    margin-right:10px;
+}
+
+.row{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.row input{
+    flex:1;
+    border:none;
+    outline:none;
+    background:#f2f2f2;
+    padding:15px;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.row button{
+    border:none;
+    outline:none;
+    background:#2575fc;
+    color:white;
+    padding:15px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.row button:hover{
+    background:#174fd6;
+}
+
+ul li{
+    list-style:none;
+    background:#f8f8f8;
+    margin-bottom:12px;
+    padding:15px;
+    border-radius:10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    cursor:pointer;
+    transition:.3s;
+}
+
+ul li:hover{
+    background:#ececec;
+}
+
+ul li.checked span{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.icons{
+    display:flex;
+    gap:12px;
+}
+
+.icons i{
+    cursor:pointer;
+    font-size:18px;
+}
+
+.fa-trash{
+    color:red;
+}
+
+.fa-circle-check{
+    color:green;
+}
+
+.fa-circle{
+    color:#2575fc;
+}
